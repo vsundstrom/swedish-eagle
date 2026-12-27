@@ -1,0 +1,7 @@
+dataset,model,lines,batch_size,read_seconds
+lines,Hurricane,6358,16,337.520573
+finland,Hurricane,13344,16,584.260029
+finland,Storm,13344,16,284.457377
+lines,Storm,6358,16,105.801786
+finland,Breeze,13344,16,122.980648
+lines,Breeze,6358,16,51.646857

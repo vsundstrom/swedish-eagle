@@ -1,0 +1,191 @@
+volume,model,lines,characters,errors,exact_lines
+1,Apex,199,16796,420,51
+1,Lion Large (direct),199,16796,968,29
+1,Lion Large (reread),199,16796,632,41
+1,Hurricane,199,16796,571,49
+1,Storm,199,16796,588,40
+1,Breeze,199,16796,1205,20
+1,Lion Medium (direct),199,16796,1055,23
+1,Lion Small (direct),199,16796,1481,23
+1,Lion Medium (matched),199,16796,1140,24
+1,Lion Small (matched),199,16796,1607,22
+2,Apex,304,12072,657,66
+2,Lion Large (direct),304,12072,712,64
+2,Lion Large (reread),304,12072,705,62
+2,Hurricane,304,12072,733,56
+2,Storm,304,12072,822,38
+2,Breeze,304,12072,1040,28
+2,Lion Medium (direct),304,12072,1041,22
+2,Lion Small (direct),304,12072,1260,20
+2,Lion Medium (matched),304,12072,1044,30
+2,Lion Small (matched),304,12072,1213,22
+3,Apex,88,6017,322,11
+3,Lion Large (direct),88,6017,448,5
+3,Lion Large (reread),88,6017,447,6
+3,Hurricane,88,6017,359,6
+3,Storm,88,6017,362,2
+3,Breeze,88,6017,490,1
+3,Lion Medium (direct),88,6017,465,4
+3,Lion Small (direct),88,6017,624,1
+3,Lion Medium (matched),88,6017,462,4
+3,Lion Small (matched),88,6017,636,2
+4,Apex,249,9685,378,80
+4,Lion Large (direct),249,9685,426,83
+4,Lion Large (reread),249,9685,414,82
+4,Hurricane,249,9685,447,82
+4,Storm,249,9685,556,64
+4,Breeze,249,9685,763,39
+4,Lion Medium (direct),249,9685,785,45
+4,Lion Small (direct),249,9685,1047,28
+4,Lion Medium (matched),249,9685,731,46
+4,Lion Small (matched),249,9685,980,26
+5,Apex,394,11253,443,161
+5,Lion Large (direct),394,11253,484,151
+5,Lion Large (reread),394,11253,484,151
+5,Hurricane,394,11253,544,142
+5,Storm,394,11253,739,91
+5,Breeze,394,11253,1087,59
+5,Lion Medium (direct),394,11253,979,68
+5,Lion Small (direct),394,11253,1371,39
+5,Lion Medium (matched),394,11253,980,64
+5,Lion Small (matched),394,11253,1336,43
+6,Apex,558,22784,1195,125
+6,Lion Large (direct),558,22784,1175,131
+6,Lion Large (reread),558,22784,1179,131
+6,Hurricane,558,22784,1162,128
+6,Storm,558,22784,1481,81
+6,Breeze,558,22784,1903,60
+6,Lion Medium (direct),558,22784,1887,50
+6,Lion Small (direct),558,22784,2251,38
+6,Lion Medium (matched),558,22784,1811,58
+6,Lion Small (matched),558,22784,2174,38
+7,Apex,378,9296,743,121
+7,Lion Large (direct),378,9296,795,115
+7,Lion Large (reread),378,9296,780,115
+7,Hurricane,378,9296,753,122
+7,Storm,378,9296,1300,33
+7,Breeze,378,9296,1647,18
+7,Lion Medium (direct),378,9296,1500,29
+7,Lion Small (direct),378,9296,1906,14
+7,Lion Medium (matched),378,9296,1494,25
+7,Lion Small (matched),378,9296,1865,13
+8,Apex,248,9317,520,50
+8,Lion Large (direct),248,9317,526,52
+8,Lion Large (reread),248,9317,514,53
+8,Hurricane,248,9317,534,50
+8,Storm,248,9317,638,35
+8,Breeze,248,9317,901,18
+8,Lion Medium (direct),248,9317,807,33
+8,Lion Small (direct),248,9317,1056,14
+8,Lion Medium (matched),248,9317,767,31
+8,Lion Small (matched),248,9317,1015,15
+9,Apex,525,17623,685,213
+9,Lion Large (direct),525,17623,712,205
+9,Lion Large (reread),525,17623,711,204
+9,Hurricane,525,17623,741,199
+9,Storm,525,17623,854,153
+9,Breeze,525,17623,1123,111
+9,Lion Medium (direct),525,17623,960,135
+9,Lion Small (direct),525,17623,1256,84
+9,Lion Medium (matched),525,17623,935,137
+9,Lion Small (matched),525,17623,1245,92
+10,Apex,501,16174,293,301
+10,Lion Large (direct),501,16174,301,301
+10,Lion Large (reread),501,16174,301,301
+10,Hurricane,501,16174,280,319
+10,Storm,501,16174,403,247
+10,Breeze,501,16174,580,188
+10,Lion Medium (direct),501,16174,472,231
+10,Lion Small (direct),501,16174,620,178
+10,Lion Medium (matched),501,16174,432,242
+10,Lion Small (matched),501,16174,553,201
+11,Apex,510,17969,436,270
+11,Lion Large (direct),510,17969,461,266
+11,Lion Large (reread),510,17969,459,266
+11,Hurricane,510,17969,406,286
+11,Storm,510,17969,477,242
+11,Breeze,510,17969,620,198
+11,Lion Medium (direct),510,17969,550,208
+11,Lion Small (direct),510,17969,729,151
+11,Lion Medium (matched),510,17969,517,227
+11,Lion Small (matched),510,17969,700,160
+12,Apex,37,962,141,4
+12,Lion Large (direct),37,962,151,4
+12,Lion Large (reread),37,962,151,4
+12,Hurricane,37,962,156,5
+12,Storm,37,962,203,0
+12,Breeze,37,962,245,0
+12,Lion Medium (direct),37,962,215,1
+12,Lion Small (direct),37,962,256,0
+12,Lion Medium (matched),37,962,221,0
+12,Lion Small (matched),37,962,248,0
+13,Apex,69,3378,101,25
+13,Lion Large (direct),69,3378,118,24
+13,Lion Large (reread),69,3378,105,24
+13,Hurricane,69,3378,110,24
+13,Storm,69,3378,133,19
+13,Breeze,69,3378,222,9
+13,Lion Medium (direct),69,3378,212,12
+13,Lion Small (direct),69,3378,328,7
+13,Lion Medium (matched),69,3378,184,9
+13,Lion Small (matched),69,3378,264,6
+14,Apex,260,6144,296,98
+14,Lion Large (direct),260,6144,320,92
+14,Lion Large (reread),260,6144,320,92
+14,Hurricane,260,6144,325,88
+14,Storm,260,6144,417,67
+14,Breeze,260,6144,609,35
+14,Lion Medium (direct),260,6144,487,53
+14,Lion Small (direct),260,6144,656,29
+14,Lion Medium (matched),260,6144,487,48
+14,Lion Small (matched),260,6144,620,34
+15,Apex,470,17206,524,212
+15,Lion Large (direct),470,17206,539,205
+15,Lion Large (reread),470,17206,535,207
+15,Hurricane,470,17206,561,213
+15,Storm,470,17206,841,128
+15,Breeze,470,17206,1260,72
+15,Lion Medium (direct),470,17206,1120,93
+15,Lion Small (direct),470,17206,1436,61
+15,Lion Medium (matched),470,17206,1068,103
+15,Lion Small (matched),470,17206,1390,66
+16,Apex,300,11695,297,156
+16,Lion Large (direct),300,11695,322,152
+16,Lion Large (reread),300,11695,322,152
+16,Hurricane,300,11695,336,156
+16,Storm,300,11695,509,111
+16,Breeze,300,11695,627,83
+16,Lion Medium (direct),300,11695,548,99
+16,Lion Small (direct),300,11695,713,69
+16,Lion Medium (matched),300,11695,541,97
+16,Lion Small (matched),300,11695,706,67
+17,Apex,153,4348,232,60
+17,Lion Large (direct),153,4348,245,60
+17,Lion Large (reread),153,4348,244,60
+17,Hurricane,153,4348,247,60
+17,Storm,153,4348,297,38
+17,Breeze,153,4348,440,22
+17,Lion Medium (direct),153,4348,381,30
+17,Lion Small (direct),153,4348,521,19
+17,Lion Medium (matched),153,4348,355,31
+17,Lion Small (matched),153,4348,471,20
+18,Apex,331,21285,1401,46
+18,Lion Large (direct),331,21285,1909,36
+18,Lion Large (reread),331,21285,1501,41
+18,Hurricane,331,21285,1518,48
+18,Storm,331,21285,1660,31
+18,Breeze,331,21285,2634,23
+18,Lion Medium (direct),331,21285,2041,33
+18,Lion Small (direct),331,21285,2598,26
+18,Lion Medium (matched),331,21285,2050,31
+18,Lion Small (matched),331,21285,2631,23
+19,Apex,784,26787,1420,263
+19,Lion Large (direct),784,26787,1637,239
+19,Lion Large (reread),784,26787,1520,246
+19,Hurricane,784,26787,1736,218
+19,Storm,784,26787,2231,135
+19,Breeze,784,26787,3036,80
+19,Lion Medium (direct),784,26787,2569,121
+19,Lion Small (direct),784,26787,3340,75
+19,Lion Medium (matched),784,26787,2504,119
+19,Lion Small (matched),784,26787,3165,86
